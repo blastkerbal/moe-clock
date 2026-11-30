@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Moe Clock
+Comment=Customize the Moe-Counter lock screen clock
+Exec=python3 @HOME@/.local/share/moe-clock/moe-clock.py
+Icon=local.tomo.MoeClock
+Categories=Settings;GNOME;GTK;
+Keywords=lock;clock;moe;counter;lockscreen;
+StartupNotify=true
