@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Download Moe-Counter digits into an extension themes/ directory.
+# Usage: ./fetch-themes [--out DIR] [--only theme1,theme2] [--list]
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "${ROOT}/build_assets.py" fetch-themes "$@"

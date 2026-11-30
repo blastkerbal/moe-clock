@@ -1,0 +1,9 @@
+{
+  "uuid": "moe-clock@tomo.local",
+  "name": "Moe Clock",
+  "description": "Shows the lock screen clock with Moe-Counter digit images. Fully offline. Customize with the Moe Clock app.",
+  "shell-version": ["50", "51", "52"],
+  "session-modes": ["user", "unlock-dialog"],
+  "settings-schema": "org.gnome.shell.extensions.moe-clock",
+  "version": 1
+}
